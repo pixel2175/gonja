@@ -2,10 +2,10 @@ package integration_test
 
 import (
 	"github.com/MakeNowJust/heredoc"
-	"github.com/nikolalohinski/gonja/v2"
-	"github.com/nikolalohinski/gonja/v2/config"
-	"github.com/nikolalohinski/gonja/v2/exec"
-	"github.com/nikolalohinski/gonja/v2/loaders"
+	"github.com/pixel2175/gonja/v2"
+	"github.com/pixel2175/gonja/v2/config"
+	"github.com/pixel2175/gonja/v2/exec"
+	"github.com/pixel2175/gonja/v2/loaders"
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -38,7 +38,7 @@ var _ = Context("expressions", func() {
 		}
 		*returnedResult, *returnedErr = t.ExecuteToString(*context)
 	})
-	Context("https://github.com/NikolaLohinski/gonja/issues/49", func() {
+	Context("https://github.com/pixel2175/gonja/issues/49", func() {
 		BeforeEach(func() {
 			*loader = loaders.MustNewMemoryLoader(map[string]string{
 				*identifier: heredoc.Doc(`
@@ -73,7 +73,7 @@ var _ = Context("expressions", func() {
 			AssertPrettyDiff(expected, *returnedResult)
 		})
 	})
-	Context("https://github.com/NikolaLohinski/gonja/issues/86", func() {
+	Context("https://github.com/pixel2175/gonja/issues/86", func() {
 		// Python/Jinja2 `or` and `and` are value-preserving short-circuit
 		// operators: they return one of the operands, not a coerced bool.
 		Context("`or` returns the first truthy operand", func() {
@@ -143,7 +143,7 @@ var _ = Context("expressions", func() {
 			})
 		})
 	})
-	Context("https://github.com/NikolaLohinski/gonja/issues/40", func() {
+	Context("https://github.com/pixel2175/gonja/issues/40", func() {
 		BeforeEach(func() {
 			*loader = loaders.MustNewMemoryLoader(map[string]string{
 				*identifier: heredoc.Doc(`

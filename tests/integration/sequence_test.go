@@ -3,8 +3,8 @@ package integration_test
 import (
 	"testing"
 
-	"github.com/nikolalohinski/gonja/v2"
-	"github.com/nikolalohinski/gonja/v2/exec"
+	"github.com/pixel2175/gonja/v2"
+	"github.com/pixel2175/gonja/v2/exec"
 )
 
 // Models an agate-style adapter: a struct with positional items and optional

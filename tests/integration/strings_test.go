@@ -2,10 +2,10 @@ package integration_test
 
 import (
 	"github.com/MakeNowJust/heredoc"
-	"github.com/nikolalohinski/gonja/v2"
-	"github.com/nikolalohinski/gonja/v2/config"
-	"github.com/nikolalohinski/gonja/v2/exec"
-	"github.com/nikolalohinski/gonja/v2/loaders"
+	"github.com/pixel2175/gonja/v2"
+	"github.com/pixel2175/gonja/v2/config"
+	"github.com/pixel2175/gonja/v2/exec"
+	"github.com/pixel2175/gonja/v2/loaders"
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -207,7 +207,7 @@ var _ = Context("strings", func() {
 				AssertPrettyDiff("one two", *returnedResult)
 			})
 		})
-		Context("https://github.com/NikolaLohinski/gonja/issues/25", func() {
+		Context("https://github.com/pixel2175/gonja/issues/25", func() {
 			BeforeEach(func() {
 				*loader = loaders.MustNewMemoryLoader(map[string]string{
 					*identifier: heredoc.Doc(`
@@ -234,7 +234,7 @@ var _ = Context("strings", func() {
 				AssertPrettyDiff(expected, *returnedResult)
 			})
 		})
-		Context("https://github.com/NikolaLohinski/gonja/issues/45", func() {
+		Context("https://github.com/pixel2175/gonja/issues/45", func() {
 			BeforeEach(func() {
 				*loader = loaders.MustNewMemoryLoader(map[string]string{
 					*identifier: heredoc.Doc(`

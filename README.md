@@ -2,7 +2,7 @@
 
 Gonja is a Go implementation of the [Jinja](https://jinja.palletsprojects.com/) template engine.
 
-This repository is a fork of [NikolaLohinski/gonja](https://github.com/NikolaLohinski/gonja).
+This repository is a fork of [NikolaLohinski/gonja](https://github.com/pixel2175/gonja).
 
 ## Purpose
 
@@ -14,7 +14,7 @@ Changes made here will primarily focus on Merodi's requirements rather than serv
 
 ## Upstream
 
-- Original repository: https://github.com/NikolaLohinski/gonja
+- Original repository: https://github.com/pixel2175/gonja
 - Original author: Nikola Lohinski
 
 ## License

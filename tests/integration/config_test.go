@@ -2,10 +2,10 @@ package integration_test
 
 import (
 	"github.com/MakeNowJust/heredoc"
-	"github.com/nikolalohinski/gonja/v2"
-	"github.com/nikolalohinski/gonja/v2/config"
-	"github.com/nikolalohinski/gonja/v2/exec"
-	"github.com/nikolalohinski/gonja/v2/loaders"
+	"github.com/pixel2175/gonja/v2"
+	"github.com/pixel2175/gonja/v2/config"
+	"github.com/pixel2175/gonja/v2/exec"
+	"github.com/pixel2175/gonja/v2/loaders"
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
@@ -339,7 +339,7 @@ var _ = Context("config", func() {
 			})
 		})
 	})
-	Context("https://github.com/NikolaLohinski/gonja/issues/18", func() {
+	Context("https://github.com/pixel2175/gonja/issues/18", func() {
 		BeforeEach(func() {
 			(*configuration).TrimBlocks = true
 			*loader = loaders.MustNewMemoryLoader(map[string]string{
@@ -371,7 +371,7 @@ var _ = Context("config", func() {
 			AssertPrettyDiff(expected, *returnedResult)
 		})
 	})
-	Context("https://github.com/NikolaLohinski/gonja/issues/27", func() {
+	Context("https://github.com/pixel2175/gonja/issues/27", func() {
 		BeforeEach(func() {
 			(*configuration).TrimBlocks = true
 			(*configuration).LeftStripBlocks = true
