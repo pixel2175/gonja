@@ -14,7 +14,7 @@ Changes made here will primarily focus on Merodi's requirements rather than serv
 
 ## Upstream
 
-- Original repository: https://github.com/pixel2175/gonja
+- Original repository: https://github.com/NikolaLohinski/gonja
 - Original author: Nikola Lohinski
 
 ## License
